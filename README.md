@@ -122,5 +122,5 @@ Run the application by providing text files as command-line arguments:
 
 ## 👨‍💻 Author
 
-**RajKamal V**
+**Rajkamal V**
 
